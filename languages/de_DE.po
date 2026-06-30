@@ -1,0 +1,237 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Strandgut 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: strandgut\n"
+
+#: functions.php:29
+msgid "Primary Menu"
+msgstr "Hauptmenü"
+
+#: inc/customizer.php:17
+msgid "Footer"
+msgstr "Footer"
+
+#: inc/customizer.php:23
+msgid "Background Color"
+msgstr "Hintergrundfarbe"
+
+#: inc/customizer.php:24
+msgid "Site Background Color"
+msgstr "Hintergrundfarbe der Seite"
+
+#: inc/customizer.php:25
+msgid "Text Color"
+msgstr "Textfarbe"
+
+#: inc/customizer.php:26
+msgid "Navigation Color"
+msgstr "Navigationsfarbe"
+
+#: inc/customizer.php:27
+msgid "Sidebar Color"
+msgstr "Sidebar-Farbe"
+
+#: inc/customizer.php:28
+msgid "Link Color"
+msgstr "Link-Farbe"
+
+#: inc/customizer.php:29
+msgid "Site Title Color"
+msgstr "Farbe des Seitentitels"
+
+#: inc/customizer.php:54
+msgid "Show logo to the left of the site title"
+msgstr "Logo links vom Seitentitel anzeigen"
+
+#: inc/customizer.php:67
+msgid "Hide site description"
+msgstr "Seitenbeschreibung ausblenden"
+
+#: inc/customizer.php:80
+msgid "Hide site title and description"
+msgstr "Seitentitel und -beschreibung ausblenden"
+
+#: inc/customizer.php:94
+msgid "Credits"
+msgstr "Credits"
+
+#: inc/customizer.php:95
+msgid "Add a small credit line in the footer for the theme and/or ClassicPress."
+msgstr "Fügt einen kleinen Hinweis im Footer für das Theme und/oder ClassicPress hinzu."
+
+#. translators: %s: theme name
+#: inc/customizer.php:108
+msgid "Show \"Theme: %s\""
+msgstr "„Theme: %s“ anzeigen"
+
+#: inc/customizer.php:121
+msgid "Show \"Proudly powered by ClassicPress\""
+msgstr "„Proudly powered by ClassicPress“ anzeigen"
+
+#: inc/customizer.php:131
+msgid "Layout"
+msgstr "Layout"
+
+#: inc/customizer.php:142
+msgid "Layout Width (px)"
+msgstr "Layout-Breite (px)"
+
+#: inc/customizer.php:143
+msgid "Maximum width of the site container."
+msgstr "Maximale Breite des Seitencontainers."
+
+#: inc/customizer.php:156
+msgid "Border Width (px)"
+msgstr "Rahmenbreite (px)"
+
+#: inc/customizer.php:157
+msgid "Border around the layout (content area, header and navigation)."
+msgstr "Rahmen um das Layout (Content-Bereich, Header und Navigation)."
+
+#: inc/customizer.php:170
+msgid "Sidebar Position"
+msgstr "Sidebar-Position"
+
+#: inc/customizer.php:171
+msgid "Choose which side the sidebar appears on."
+msgstr "Wähle, auf welcher Seite die Sidebar erscheinen soll."
+
+#: inc/customizer.php:175
+msgid "Left"
+msgstr "Links"
+
+#: inc/customizer.php:176
+msgid "Right"
+msgstr "Rechts"
+
+#: functions.php:66
+msgid "Main Sidebar"
+msgstr "Haupt-Sidebar"
+
+#: functions.php:68
+msgid "Main sidebar for widgets"
+msgstr "Haupt-Sidebar für Widgets"
+
+#. translators: 1: post date, 2: linked author name
+#: inc/template-tags.php:5
+msgid "Posted on %1$s by %2$s"
+msgstr "Veröffentlicht am %1$s von %2$s"
+
+#: single.php:28
+#: page.php:14
+#: page-fullwidth.php:18
+msgid "Pages:"
+msgstr "Seiten:"
+
+#: index.php:29
+#: archive.php:48
+#: search.php:50
+#: single.php:36
+msgid "Categories:"
+msgstr "Kategorien:"
+
+#: index.php:33
+#: archive.php:52
+#: search.php:54
+#: single.php:40
+msgid "Tags:"
+msgstr "Schlagwörter:"
+
+#. translators: %s: number of comments
+#: comments.php:18
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%s Kommentar"
+msgstr[1] "%s Kommentare"
+
+#: comments.php:38
+msgid "Comments are closed."
+msgstr "Kommentare sind geschlossen."
+
+#. translators: %s: search query
+#: search.php:11
+msgid "Search Results for: %s"
+msgstr "Suchergebnisse für: %s"
+
+#: index.php:25
+#: archive.php:43
+#: search.php:45
+msgid "Read More →"
+msgstr "Weiterlesen →"
+
+#: inc/template-tags.php:24
+msgid "No Comments"
+msgstr "Keine Kommentare"
+
+#: inc/template-tags.php:25
+msgid "1 Comment"
+msgstr "1 Kommentar"
+
+#: inc/template-tags.php:26
+msgid "% Comments"
+msgstr "% Kommentare"
+
+#: index.php:43
+#: archive.php:65
+#: search.php:67
+msgid "← Older"
+msgstr "← Ältere"
+
+#: index.php:44
+#: archive.php:66
+#: search.php:68
+msgid "Newer →"
+msgstr "Neuere →"
+
+#: search.php:75
+msgid "No results found."
+msgstr "Keine Ergebnisse gefunden."
+
+#: 404.php:7
+msgid "Page Not Found"
+msgstr "Seite nicht gefunden"
+
+#: 404.php:10
+msgid "The page you were looking for could not be found. It might have been moved or no longer exists."
+msgstr "Die gesuchte Seite konnte nicht gefunden werden. Möglicherweise wurde sie verschoben oder existiert nicht mehr."
+
+#: searchform.php:2
+msgid "Search for:"
+msgstr "Suchen nach:"
+
+#: searchform.php:7
+msgid "Search …"
+msgstr "Suchen …"
+
+#: searchform.php:11
+msgid "Search"
+msgstr "Suchen"
+
+#: index.php:49
+#: archive.php:73
+msgid "No posts found."
+msgstr "Keine Beiträge gefunden."
+
+#: footer.php:5
+msgid "All Rights Reserved."
+msgstr "Alle Rechte vorbehalten."
+
+#. translators: %s: linked "ClassicPress.net"
+#: footer.php:14
+msgid "Proudly powered by %s"
+msgstr "Stolz präsentiert von %s"
+
+#. translators: %s: linked theme name
+#: footer.php:25
+msgid "Theme: %s"
+msgstr "Theme: %s"
+
+#: sidebar.php:5
+msgid "No widgets yet — add some under Appearance → Widgets."
+msgstr "Noch keine Widgets — füge welche unter Design → Widgets hinzu."

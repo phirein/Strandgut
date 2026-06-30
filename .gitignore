@@ -1,0 +1,19 @@
+# SFTP / editor config
+.vscode/sftp.json
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives / local backups
+*.zip
+*.bak
+
+# Logs
+*.log
+
+# Dependencies (if you ever add tooling)
+node_modules/
+vendor/
+
